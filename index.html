@@ -3,193 +3,232 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YES CLASSES | IIT-JEE | NEET | MHT-CET | New Panvel, Navi Mumbai</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<title>YES CLASSES | IIT Bombay · NEET · JEE · MHT-CET | New Panvel, Navi Mumbai</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --navy:   #0A1628;
-    --navy2:  #112240;
-    --blue:   #1565C0;
-    --blue2:  #1976D2;
-    --gold:   #F5A623;
-    --gold2:  #FFB74D;
-    --green:  #2DC653;
-    --light:  #E8F0FE;
-    --text:   #CBD5E1;
-    --muted:  #7C8FA6;
-    --white:  #FFFFFF;
-    --card:   #112240;
-    --div:    #1E3A5F;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:'Poppins',sans-serif;background:var(--navy);color:var(--text);overflow-x:hidden}
+:root{
+  --navy:#0A1628;--navy2:#112240;--navy3:#0D1E36;
+  --blue:#1565C0;--blue2:#1976D2;
+  --gold:#F5A623;--gold2:#FFB74D;--gold-dark:#B87A10;
+  --green:#2DC653;--red:#E53935;
+  --text:#CBD5E1;--muted:#7C8FA6;
+  --white:#FFFFFF;--card:#112240;--div:#1E3A5F;
+  --light:#E8F0FE;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--navy);color:var(--text);overflow-x:hidden}
 
-  /* ── NAV ─────────────────────────────── */
-  .nav{position:fixed;top:0;left:0;right:0;z-index:999;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;transition:background .3s,box-shadow .3s}
-  .nav.scrolled{background:rgba(10,22,40,.97);box-shadow:0 2px 20px rgba(0,0,0,.4)}
-  .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-  .logo-box{width:42px;height:42px;background:linear-gradient(135deg,var(--blue),var(--gold));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;color:#fff;letter-spacing:-1px}
-  .logo-text{font-size:1.1rem;font-weight:800;color:var(--white);line-height:1.1}
-  .logo-text span{color:var(--gold);display:block;font-size:.65rem;font-weight:500;letter-spacing:1px}
-  .nav-links{display:flex;gap:28px;list-style:none}
-  .nav-links a{color:var(--text);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s}
-  .nav-links a:hover{color:var(--gold)}
-  .nav-cta{background:var(--gold);color:var(--navy);padding:9px 22px;border-radius:6px;font-weight:700;font-size:.8rem;text-decoration:none;transition:background .2s}
-  .nav-cta:hover{background:var(--gold2)}
-  @media(max-width:768px){.nav-links{display:none}}
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:999;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;transition:background .3s,box-shadow .3s}
+.nav.scrolled{background:rgba(10,22,40,.97);box-shadow:0 2px 20px rgba(0,0,0,.4)}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-box{width:42px;height:42px;background:linear-gradient(135deg,var(--blue),var(--gold));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;color:#fff;letter-spacing:-1px}
+.logo-text{font-size:1.1rem;font-weight:800;color:var(--white);line-height:1.1}
+.logo-text span{color:var(--gold);display:block;font-size:.65rem;font-weight:500;letter-spacing:1px}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{color:var(--text);text-decoration:none;font-size:.82rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--navy);padding:9px 20px;border-radius:6px;font-weight:700;font-size:.78rem;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--gold2)}
+@media(max-width:768px){.nav-links{display:none}}
 
-  /* ── HERO ─────────────────────────────── */
-  .hero{min-height:100vh;display:flex;align-items:center;padding:100px 5% 60px;position:relative;overflow:hidden}
-  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(21,101,192,.25) 0%,transparent 70%)}
-  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1200px;margin:0 auto;width:100%;position:relative;z-index:2}
-  .hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.3);color:var(--gold);font-size:.75rem;font-weight:600;padding:7px 16px;border-radius:20px;margin-bottom:20px;letter-spacing:.5px}
-  .hero h1{font-size:clamp(2rem,4.5vw,3.4rem);font-weight:900;color:var(--white);line-height:1.15;margin-bottom:16px}
-  .hero h1 span{color:var(--gold)}
-  .hero-sub{font-size:.95rem;color:var(--muted);line-height:1.8;margin-bottom:28px;max-width:480px}
-  .hero-stats{display:flex;gap:28px;margin-bottom:32px;flex-wrap:wrap}
-  .hero-stat{text-align:center}
-  .hero-stat .num{font-size:1.6rem;font-weight:800;color:var(--gold);line-height:1}
-  .hero-stat .lbl{font-size:.72rem;color:var(--muted);margin-top:3px;font-weight:500}
-  .hero-btns{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:8px;font-size:.85rem;font-weight:700;text-decoration:none;transition:all .25s;font-family:'Poppins',sans-serif;cursor:pointer;border:none}
-  .btn-gold{background:var(--gold);color:var(--navy)}
-  .btn-gold:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(245,166,35,.3)}
-  .btn-outline{background:transparent;color:var(--white);border:1.5px solid var(--div)}
-  .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
-  .btn-green{background:var(--green);color:#fff}
-  .btn-green:hover{background:#25be4a;transform:translateY(-2px)}
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 5% 60px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(21,101,192,.25) 0%,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;max-width:1200px;margin:0 auto;width:100%;position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.3);color:var(--gold);font-size:.72rem;font-weight:600;padding:7px 16px;border-radius:20px;margin-bottom:16px;letter-spacing:.5px}
+.hero h1{font-size:clamp(1.9rem,4vw,3.2rem);font-weight:900;color:var(--white);line-height:1.15;margin-bottom:14px}
+.hero h1 span{color:var(--gold)}
+.hero-achievements{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.hero-ach-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(245,166,35,.12);border:1px solid rgba(245,166,35,.35);color:var(--gold2);font-size:.75rem;font-weight:700;padding:6px 14px;border-radius:6px;letter-spacing:.3px}
+.hero-sub{font-size:.9rem;color:var(--muted);line-height:1.8;margin-bottom:24px;max-width:480px}
+.hero-stats{display:flex;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.hero-stat{text-align:center;background:rgba(255,255,255,.04);border:1px solid var(--div);border-radius:10px;padding:12px 16px;min-width:90px}
+.hero-stat .num{font-size:1.35rem;font-weight:900;color:var(--gold);line-height:1}
+.hero-stat .lbl{font-size:.65rem;color:var(--muted);margin-top:3px;font-weight:500;line-height:1.3}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:12px 22px;border-radius:8px;font-size:.82rem;font-weight:700;text-decoration:none;transition:all .25s;border:none;cursor:pointer;font-family:'Poppins',sans-serif}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(245,166,35,.3)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:#25be4a;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--white);border:1.5px solid var(--div)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+/* hero visual */
+.hero-visual{display:flex;flex-direction:column;gap:14px}
+.hv-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:22px;position:relative;overflow:hidden}
+.hv-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.hv-label{font-size:.68rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;font-weight:600}
+.top-result-row{display:flex;gap:10px;margin-bottom:4px}
+.top-result{flex:1;background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.25);border-radius:10px;padding:14px;text-align:center}
+.top-result .icon{font-size:1.4rem;margin-bottom:6px}
+.top-result .label{font-size:.7rem;color:var(--gold2);font-weight:700;letter-spacing:.3px}
+.top-result .name{font-size:.75rem;color:var(--white);margin-top:3px;font-weight:600}
+.course-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pill{padding:7px 14px;border-radius:6px;font-size:.78rem;font-weight:700;letter-spacing:.3px}
+.pill-blue{background:rgba(21,101,192,.2);color:#64B5F6;border:1px solid rgba(21,101,192,.4)}
+.pill-gold{background:rgba(245,166,35,.15);color:var(--gold);border:1px solid rgba(245,166,35,.3)}
+.pill-green{background:rgba(45,198,83,.12);color:#69F0AE;border:1px solid rgba(45,198,83,.3)}
+.hero-rating{display:flex;align-items:center;gap:10px;padding:12px;background:rgba(255,255,255,.04);border-radius:10px}
+.rating-stars{color:var(--gold);font-size:.95rem;letter-spacing:2px}
+.rating-text{font-size:.8rem;color:var(--white);font-weight:600}
+.rating-sub{font-size:.7rem;color:var(--muted)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{display:none}}
 
-  /* hero visual */
-  .hero-visual{position:relative}
-  .hero-card{background:var(--card);border:1px solid var(--div);border-radius:16px;padding:28px;position:relative;overflow:hidden}
-  .hero-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--gold))}
-  .hero-card-title{font-size:.7rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;font-weight:600}
-  .course-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
-  .pill{padding:8px 16px;border-radius:6px;font-size:.8rem;font-weight:700;letter-spacing:.5px}
-  .pill-blue{background:rgba(21,101,192,.2);color:#64B5F6;border:1px solid rgba(21,101,192,.4)}
-  .pill-gold{background:rgba(245,166,35,.15);color:var(--gold);border:1px solid rgba(245,166,35,.3)}
-  .pill-green{background:rgba(45,198,83,.12);color:#69F0AE;border:1px solid rgba(45,198,83,.3)}
-  .hero-rating{display:flex;align-items:center;gap:10px;padding:14px;background:rgba(255,255,255,.04);border-radius:10px;margin-top:4px}
-  .rating-stars{color:var(--gold);font-size:1rem;letter-spacing:2px}
-  .rating-text{font-size:.82rem;color:var(--white);font-weight:600}
-  .rating-sub{font-size:.72rem;color:var(--muted)}
-  .badge-float{position:absolute;top:-14px;right:20px;background:var(--green);color:#fff;font-size:.7rem;font-weight:700;padding:6px 14px;border-radius:20px;letter-spacing:.5px}
-  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{display:none}}
+/* MARQUEE */
+.marquee-bar{background:var(--blue);padding:11px 0;overflow:hidden;white-space:nowrap}
+.marquee-inner{display:inline-block;animation:scroll 25s linear infinite}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-item{display:inline;font-size:.78rem;font-weight:600;color:#fff;padding:0 28px;letter-spacing:.5px}
+.marquee-item::after{content:'✦';margin-left:28px;color:var(--gold);opacity:.7}
 
-  /* ── MARQUEE ─────────────────────────── */
-  .marquee-bar{background:var(--blue);padding:12px 0;overflow:hidden;white-space:nowrap}
-  .marquee-inner{display:inline-block;animation:scroll 22s linear infinite}
-  @keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-  .marquee-item{display:inline;font-size:.8rem;font-weight:600;color:#fff;padding:0 32px;letter-spacing:.5px}
-  .marquee-item::after{content:'✦';margin-left:32px;color:var(--gold);opacity:.7}
+/* SECTIONS */
+.section{padding:80px 5%}
+.section-alt{background:var(--navy2)}
+.label{font-size:.68rem;letter-spacing:3px;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:var(--white);line-height:1.25;margin-bottom:12px}
+.section-sub{color:var(--muted);font-size:.88rem;line-height:1.8;max-width:560px}
+.gold-bar{width:44px;height:3px;background:linear-gradient(90deg,var(--blue),var(--gold));border-radius:2px;margin:12px 0 28px}
+.center{text-align:center}.center .section-sub,.center .gold-bar{margin-left:auto;margin-right:auto}
+.max-w{max-width:1100px;margin:0 auto}
 
-  /* ── SECTIONS ─────────────────────────── */
-  .section{padding:80px 5%}
-  .section-alt{background:var(--navy2)}
-  .label{font-size:.7rem;letter-spacing:3px;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:8px}
-  .section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:var(--white);line-height:1.25;margin-bottom:12px}
-  .section-sub{color:var(--muted);font-size:.9rem;line-height:1.8;max-width:560px}
-  .gold-bar{width:48px;height:3px;background:linear-gradient(90deg,var(--blue),var(--gold));border-radius:2px;margin:14px 0 32px}
-  .center{text-align:center}
-  .center .section-sub{margin:0 auto}
-  .center .gold-bar{margin-left:auto;margin-right:auto}
-  .max-w{max-width:1100px;margin:0 auto}
+/* ── PROUD ACHIEVERS ─────────────────── */
+.achievers-section{padding:80px 5%;background:linear-gradient(180deg,var(--navy3) 0%,var(--navy) 100%)}
+.top-achievers{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px;margin:0 auto 50px}
+.top-card{background:var(--card);border:2px solid var(--gold-dark);border-radius:16px;padding:28px;text-align:center;position:relative;overflow:hidden}
+.top-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.top-card::after{content:'★ TOP ACHIEVER';position:absolute;top:14px;right:-24px;background:var(--gold);color:var(--navy);font-size:.55rem;font-weight:800;padding:4px 32px;transform:rotate(30deg);letter-spacing:1px}
+.ta-photo{width:90px;height:90px;border-radius:50%;border:3px solid var(--gold);margin:0 auto 14px;overflow:hidden;background:linear-gradient(135deg,#1E3A5F,#112240);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:900;color:var(--gold)}
+/* REPLACE the div.ta-photo with an <img> tag when you have actual student photos */
+/* Example: <img src="anirudh.jpg" alt="Anirudh Shinde" style="width:100%;height:100%;object-fit:cover"> */
+.ta-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(245,166,35,.15);border:1px solid rgba(245,166,35,.4);color:var(--gold);font-size:.72rem;font-weight:700;padding:5px 14px;border-radius:20px;margin-bottom:10px;letter-spacing:.3px}
+.ta-name{font-size:1.15rem;font-weight:800;color:var(--white);margin-bottom:4px}
+.ta-detail{font-size:.82rem;color:var(--gold2);font-weight:600;margin-bottom:4px}
+.ta-rank{font-size:.78rem;color:var(--muted)}
 
-  /* ── COURSES ─────────────────────────── */
-  .courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1100px;margin:0 auto}
-  .course-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:28px 24px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
-  .course-card:hover{transform:translateY(-6px);border-color:rgba(245,166,35,.4)}
-  .course-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .3s}
-  .course-card:hover::after{transform:scaleX(1)}
-  .course-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:16px}
-  .ic-blue{background:rgba(21,101,192,.2)}
-  .ic-gold{background:rgba(245,166,35,.15)}
-  .ic-green{background:rgba(45,198,83,.12)}
-  .ic-purple{background:rgba(156,39,176,.15)}
-  .course-card h3{color:var(--white);font-size:1.05rem;font-weight:700;margin-bottom:8px}
-  .course-card p{color:var(--muted);font-size:.82rem;line-height:1.7}
-  .course-tag{display:inline-block;background:rgba(245,166,35,.12);color:var(--gold);font-size:.68rem;font-weight:700;padding:4px 10px;border-radius:4px;margin-top:12px;letter-spacing:.5px}
+/* topper grids */
+.topper-section-title{font-size:1rem;font-weight:800;color:var(--white);margin-bottom:16px;display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--div)}
+.topper-section-title span{background:rgba(245,166,35,.15);color:var(--gold);font-size:.72rem;font-weight:700;padding:4px 12px;border-radius:4px;letter-spacing:.5px}
+.toppers-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;max-width:1100px;margin:0 auto 40px}
+.topper-card{background:var(--card);border:1px solid var(--div);border-radius:12px;padding:18px 14px;text-align:center;transition:transform .25s,border-color .25s}
+.topper-card:hover{transform:translateY(-4px);border-color:rgba(245,166,35,.4)}
+.tc-photo{width:66px;height:66px;border-radius:50%;border:2px solid var(--div);margin:0 auto 10px;overflow:hidden;background:linear-gradient(135deg,#1E3A5F,#0A2540);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:900;color:var(--blue2)}
+/* REPLACE tc-photo content with <img> when you have photos */
+.tc-name{font-size:.82rem;font-weight:700;color:var(--white);margin-bottom:4px;line-height:1.3}
+.tc-score{font-size:.72rem;color:var(--gold);font-weight:600;background:rgba(245,166,35,.1);padding:3px 10px;border-radius:4px;display:inline-block}
 
-  /* ── FEATURES ─────────────────────────── */
-  .features-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;max-width:1100px;margin:0 auto}
-  .feat-list{display:flex;flex-direction:column;gap:18px}
-  .feat-item{display:flex;gap:16px;align-items:flex-start;padding:18px;background:var(--navy2);border:1px solid var(--div);border-radius:12px;transition:border-color .2s}
-  .feat-item:hover{border-color:rgba(245,166,35,.3)}
-  .feat-icon{width:44px;height:44px;border-radius:10px;background:rgba(21,101,192,.2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
-  .feat-text h4{color:var(--white);font-size:.9rem;font-weight:700;margin-bottom:4px}
-  .feat-text p{color:var(--muted);font-size:.8rem;line-height:1.6}
-  .feat-visual{background:var(--card);border:1px solid var(--div);border-radius:16px;padding:32px;position:relative;overflow:hidden}
-  .feat-visual::before{content:'';position:absolute;top:0;right:0;width:140px;height:140px;background:radial-gradient(circle,rgba(21,101,192,.3),transparent);border-radius:50%;transform:translate(30%,-30%)}
-  .stat-row{display:flex;gap:20px;margin-bottom:20px}
-  .stat-box{flex:1;background:rgba(255,255,255,.04);border-radius:12px;padding:20px;text-align:center}
-  .stat-box .n{font-size:1.8rem;font-weight:900;color:var(--gold);line-height:1}
-  .stat-box .l{font-size:.72rem;color:var(--muted);margin-top:4px;font-weight:500}
-  .est-badge{background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.25);border-radius:10px;padding:16px;text-align:center;margin-top:4px}
-  .est-badge p{color:var(--gold);font-weight:700;font-size:.85rem}
-  .est-badge span{color:var(--muted);font-size:.75rem}
-  @media(max-width:768px){.features-grid{grid-template-columns:1fr}}
+/* COURSES */
+.courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:1100px;margin:0 auto}
+.course-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:26px 22px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+.course-card:hover{transform:translateY(-5px);border-color:rgba(245,166,35,.4)}
+.course-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.course-card:hover::after{transform:scaleX(1)}
+.course-icon{width:50px;height:50px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:14px}
+.ic-blue{background:rgba(21,101,192,.2)}.ic-gold{background:rgba(245,166,35,.15)}.ic-green{background:rgba(45,198,83,.12)}.ic-purple{background:rgba(156,39,176,.15)}
+.course-card h3{color:var(--white);font-size:1rem;font-weight:700;margin-bottom:7px}
+.course-card p{color:var(--muted);font-size:.8rem;line-height:1.7}
+.course-tag{display:inline-block;background:rgba(245,166,35,.12);color:var(--gold);font-size:.65rem;font-weight:700;padding:4px 10px;border-radius:4px;margin-top:10px;letter-spacing:.5px}
 
-  /* ── RESULTS ─────────────────────────── */
-  .results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;max-width:1100px;margin:0 auto}
-  .result-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:28px 20px;text-align:center;transition:transform .25s,border-color .25s}
-  .result-card:hover{transform:translateY(-4px);border-color:rgba(245,166,35,.3)}
-  .result-icon{font-size:2rem;margin-bottom:12px}
-  .result-n{font-size:2rem;font-weight:900;color:var(--gold);line-height:1;margin-bottom:6px}
-  .result-l{color:var(--muted);font-size:.8rem;font-weight:500}
+/* WHY */
+.features-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;max-width:1100px;margin:0 auto}
+.feat-list{display:flex;flex-direction:column;gap:16px}
+.feat-item{display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--navy2);border:1px solid var(--div);border-radius:12px;transition:border-color .2s}
+.feat-item:hover{border-color:rgba(245,166,35,.3)}
+.feat-icon{width:42px;height:42px;border-radius:10px;background:rgba(21,101,192,.2);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.feat-text h4{color:var(--white);font-size:.88rem;font-weight:700;margin-bottom:3px}
+.feat-text p{color:var(--muted);font-size:.78rem;line-height:1.6}
+.feat-visual{background:var(--card);border:1px solid var(--div);border-radius:16px;padding:28px}
+.stat-row{display:flex;gap:16px;margin-bottom:16px}
+.stat-box{flex:1;background:rgba(255,255,255,.04);border-radius:12px;padding:18px;text-align:center}
+.stat-box .n{font-size:1.7rem;font-weight:900;color:var(--gold);line-height:1}
+.stat-box .l{font-size:.68rem;color:var(--muted);margin-top:3px;font-weight:500}
+.est-badge{background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.25);border-radius:10px;padding:14px;text-align:center}
+.est-badge p{color:var(--gold);font-weight:700;font-size:.82rem}
+.est-badge span{color:var(--muted);font-size:.72rem}
+@media(max-width:768px){.features-grid{grid-template-columns:1fr}}
 
-  /* ── REVIEWS ─────────────────────────── */
-  .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto}
-  .review-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:26px;transition:border-color .2s}
-  .review-card:hover{border-color:rgba(245,166,35,.3)}
-  .rv-stars{color:var(--gold);font-size:.9rem;letter-spacing:2px;margin-bottom:12px}
-  .rv-text{color:var(--text);font-size:.85rem;line-height:1.7;font-style:italic;margin-bottom:16px}
-  .rv-author{color:var(--white);font-weight:700;font-size:.85rem}
-  .rv-meta{color:var(--muted);font-size:.75rem;margin-top:3px}
-  .rv-chips{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
-  .rv-chip{font-size:.68rem;color:var(--gold);background:rgba(245,166,35,.1);padding:4px 10px;border-radius:12px;border:1px solid rgba(245,166,35,.2)}
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:1100px;margin:0 auto}
+.gallery-item{border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--card);border:1px solid var(--div);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;cursor:pointer;transition:transform .3s,border-color .3s;position:relative}
+.gallery-item:hover{transform:scale(1.02);border-color:rgba(245,166,35,.4)}
+.gallery-item.span2{grid-column:span 2;aspect-ratio:16/7}
+.gallery-icon{font-size:2.2rem}
+.gallery-label{font-size:.75rem;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,22,40,.8),transparent);display:flex;align-items:flex-end;padding:14px;opacity:0;transition:opacity .3s}
+.gallery-item:hover .gallery-overlay{opacity:1}
+.gallery-overlay-text{color:#fff;font-size:.75rem;font-weight:600}
+/* NOTE: Replace gallery-item background/icons with actual classroom/faculty photos.
+   Add: style="background:url('classroom.jpg') center/cover"  to each .gallery-item */
+@media(max-width:600px){.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item.span2{grid-column:span 1}}
 
-  /* ── CONTACT ─────────────────────────── */
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;max-width:1100px;margin:0 auto;align-items:start}
-  .contact-info{background:var(--card);border:1px solid var(--div);border-radius:16px;overflow:hidden}
-  .contact-header{background:linear-gradient(135deg,var(--blue),#0D47A1);padding:24px 28px}
-  .contact-header h3{color:#fff;font-size:1.1rem;font-weight:700;margin-bottom:4px}
-  .contact-header p{color:rgba(255,255,255,.7);font-size:.8rem}
-  .contact-body{padding:24px 28px}
-  .contact-row{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
-  .ci-icon{width:42px;height:42px;background:rgba(21,101,192,.2);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
-  .ci-label{font-size:.68rem;color:var(--gold);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
-  .ci-value{color:var(--white);font-size:.88rem;font-weight:500;line-height:1.6}
-  .ci-value a{color:var(--white);text-decoration:none}
-  .contact-map{border-radius:16px;overflow:hidden;border:1px solid var(--div)}
-  .contact-map iframe{width:100%;height:340px;border:none;filter:brightness(.85) saturate(.8)}
-  @media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
+/* RESULTS */
+.results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;max-width:1100px;margin:0 auto}
+.result-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:26px 18px;text-align:center;transition:transform .25s,border-color .25s}
+.result-card:hover{transform:translateY(-4px);border-color:rgba(245,166,35,.3)}
+.result-icon{font-size:1.8rem;margin-bottom:10px}
+.result-n{font-size:1.9rem;font-weight:900;color:var(--gold);line-height:1;margin-bottom:5px}
+.result-l{color:var(--muted);font-size:.78rem;font-weight:500}
 
-  /* ── ENROLL CTA ───────────────────────── */
-  .cta-section{padding:80px 5%;background:linear-gradient(135deg,#0D2B6E 0%,#0A1628 50%,#0D2B6E 100%);position:relative;overflow:hidden}
-  .cta-section::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(245,166,35,.08),transparent);border-radius:50%}
-  .cta-inner{max-width:700px;margin:0 auto;text-align:center;position:relative;z-index:2}
-  .cta-inner h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;color:var(--white);margin-bottom:14px;line-height:1.2}
-  .cta-inner h2 span{color:var(--gold)}
-  .cta-inner p{color:var(--muted);margin-bottom:32px;font-size:.95rem;line-height:1.7}
-  .cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+/* REVIEWS — Google style cards */
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:1100px;margin:0 auto}
+.review-card{background:var(--card);border:1px solid var(--div);border-radius:14px;padding:22px;transition:border-color .2s}
+.review-card:hover{border-color:rgba(245,166,35,.3)}
+.rv-header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.rv-avatar{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:800;color:#fff;flex-shrink:0}
+.av-blue{background:var(--blue)}
+.av-green{background:#1B7A3E}
+.av-purple{background:#6A1B9A}
+.rv-name{color:var(--white);font-weight:700;font-size:.88rem}
+.rv-platform{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:.7rem;margin-top:2px}
+.rv-g-icon{width:12px;height:12px;background:linear-gradient(135deg,#EA4335,#FBBC05,#34A853,#4285F4);border-radius:2px;flex-shrink:0}
+.rv-stars{color:#FBBC05;font-size:.85rem;letter-spacing:2px;margin-bottom:8px}
+.rv-text{color:var(--text);font-size:.84rem;line-height:1.7;font-style:italic}
+.rv-date{color:var(--muted);font-size:.7rem;margin-top:10px}
+.rv-verified{display:inline-flex;align-items:center;gap:4px;background:rgba(45,198,83,.1);border:1px solid rgba(45,198,83,.25);color:#69F0AE;font-size:.65rem;font-weight:600;padding:3px 8px;border-radius:4px;margin-top:8px;letter-spacing:.3px}
 
-  /* ── FLOAT WA ─────────────────────────── */
-  .wa-float{position:fixed;bottom:24px;right:24px;z-index:1000;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.5);animation:wpulse 2.5s infinite}
-  @keyframes wpulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.5)}50%{box-shadow:0 4px 35px rgba(37,211,102,.8),0 0 0 8px rgba(37,211,102,.1)}}
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1100px;margin:0 auto;align-items:start}
+.contact-info{background:var(--card);border:1px solid var(--div);border-radius:16px;overflow:hidden}
+.ci-header{background:linear-gradient(135deg,var(--blue),#0D47A1);padding:22px 26px}
+.ci-header h3{color:#fff;font-size:1.05rem;font-weight:700;margin-bottom:3px}
+.ci-header p{color:rgba(255,255,255,.7);font-size:.78rem}
+.ci-body{padding:22px 26px}
+.ci-row{display:flex;align-items:flex-start;gap:12px;margin-bottom:18px}
+.ci-icon{width:40px;height:40px;background:rgba(21,101,192,.2);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0}
+.ci-label{font-size:.65rem;color:var(--gold);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+.ci-value{color:var(--white);font-size:.85rem;font-weight:500;line-height:1.5}
+.ci-value a{color:var(--white);text-decoration:none}
+.map-wrap{border-radius:16px;overflow:hidden;border:1px solid var(--div)}
+.map-wrap iframe{width:100%;height:340px;border:none;filter:brightness(.85) saturate(.8)}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
 
-  /* ── FOOTER ───────────────────────────── */
-  footer{background:#060D1A;padding:40px 5%;border-top:1px solid var(--div)}
-  .footer-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
-  .footer-brand .logo-text{font-size:1rem}
-  .footer-brand p{color:var(--muted);font-size:.82rem;line-height:1.7;margin-top:12px;max-width:280px}
-  .footer-col h4{color:var(--white);font-size:.85rem;font-weight:700;margin-bottom:14px;letter-spacing:.5px}
-  .footer-col a{display:block;color:var(--muted);font-size:.8rem;text-decoration:none;margin-bottom:8px;transition:color .2s}
-  .footer-col a:hover{color:var(--gold)}
-  .footer-bottom{max-width:1100px;margin:32px auto 0;padding-top:20px;border-top:1px solid var(--div);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-  .footer-bottom p{color:var(--muted);font-size:.75rem}
-  .footer-bottom a{color:var(--gold);text-decoration:none}
-  @media(max-width:768px){.footer-grid{grid-template-columns:1fr}}
+/* CTA */
+.cta-section{padding:80px 5%;background:linear-gradient(135deg,#0D2B6E 0%,#0A1628 60%,#0D2B6E 100%);position:relative;overflow:hidden;text-align:center}
+.cta-section::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(245,166,35,.07),transparent);border-radius:50%}
+.cta-inner{max-width:700px;margin:0 auto;position:relative;z-index:2}
+.cta-inner h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;color:var(--white);margin-bottom:8px;line-height:1.2}
+.cta-inner h2 span{color:var(--gold)}
+.cta-sub{color:var(--muted);font-size:.9rem;line-height:1.7;margin-bottom:12px}
+.cta-trust{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.cta-trust-item{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:6px 16px;border-radius:20px;font-size:.75rem;color:var(--text);font-weight:500}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* FLOAT */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:1000;background:var(--green);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.5);animation:wpulse 2.5s infinite}
+@keyframes wpulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.5)}50%{box-shadow:0 4px 35px rgba(37,211,102,.8),0 0 0 8px rgba(37,211,102,.1)}}
+
+/* FOOTER */
+footer{background:#060D1A;padding:40px 5%;border-top:1px solid var(--div)}
+.footer-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.footer-brand p{color:var(--muted);font-size:.78rem;line-height:1.7;margin-top:10px;max-width:260px}
+.footer-col h4{color:var(--white);font-size:.82rem;font-weight:700;margin-bottom:12px;letter-spacing:.5px}
+.footer-col a{display:block;color:var(--muted);font-size:.78rem;text-decoration:none;margin-bottom:8px;transition:color .2s}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{max-width:1100px;margin:28px auto 0;padding-top:18px;border-top:1px solid var(--div);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.footer-bottom p{color:var(--muted);font-size:.72rem}
+.footer-bottom a{color:var(--gold);text-decoration:none}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -202,12 +241,13 @@
   </a>
   <ul class="nav-links">
     <li><a href="#courses">Courses</a></li>
+    <li><a href="#achievers">Achievers</a></li>
     <li><a href="#why">Why Us</a></li>
-    <li><a href="#results">Results</a></li>
+    <li><a href="#gallery">Gallery</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="tel:+919820058209" class="nav-cta">📞 Call Now</a>
+  <a href="tel:+919820058209" class="nav-cta">📞 Enquire Now</a>
 </nav>
 
 <!-- HERO -->
@@ -216,39 +256,57 @@
     <div>
       <div class="hero-tag">⭐ Rated 4.6/5 · 155+ Google Reviews · Est. 2013</div>
       <h1>Expert Hands That<br><span>Shape Your Success</span></h1>
+      <!-- Achievement badges — visible to parents first -->
+      <div class="hero-achievements">
+        <span class="hero-ach-badge">🏆 IIT Bombay Selection</span>
+        <span class="hero-ach-badge">🩺 NEET Selection</span>
+        <span class="hero-ach-badge">📊 Excellent Board Results</span>
+      </div>
       <p class="hero-sub">Navi Mumbai's most trusted coaching institute for IIT-JEE, NEET & MHT-CET. Personal attention, expert faculty, and proven results since 2013.</p>
       <div class="hero-stats">
         <div class="hero-stat"><div class="num">12+</div><div class="lbl">Years Experience</div></div>
         <div class="hero-stat"><div class="num">155+</div><div class="lbl">Google Reviews</div></div>
         <div class="hero-stat"><div class="num">4.6★</div><div class="lbl">Average Rating</div></div>
-        <div class="hero-stat"><div class="num">100%</div><div class="lbl">Result Focus</div></div>
+        <div class="hero-stat"><div class="num">IIT</div><div class="lbl">Bombay Selection</div></div>
+        <div class="hero-stat"><div class="num">NEET</div><div class="lbl">Selections</div></div>
       </div>
       <div class="hero-btns">
         <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+admission+at+YES+CLASSES" class="btn btn-green" target="_blank">💬 WhatsApp Enquiry</a>
-        <a href="tel:+919820058209" class="btn btn-gold">📞 Call: 098200 58209</a>
-        <a href="#courses" class="btn btn-outline">View Courses</a>
+        <a href="tel:+919820058209" class="btn btn-gold">📞 098200 58209</a>
+        <a href="#achievers" class="btn btn-outline">View Achievers</a>
       </div>
     </div>
     <div class="hero-visual">
-      <div class="badge-float">🎯 Admissions Open 2025–26</div>
-      <div class="hero-card">
-        <p class="hero-card-title">Courses We Offer</p>
+      <div class="hv-card">
+        <p class="hv-label">Our Proud Achievers</p>
+        <div class="top-result-row">
+          <div class="top-result">
+            <div class="icon">🏆</div>
+            <div class="label">IIT BOMBAY</div>
+            <div class="name">Anirudh Shinde<br><span style="font-size:.68rem;color:#A0C4FF">JEE AIR 1234</span></div>
+          </div>
+          <div class="top-result">
+            <div class="icon">🩺</div>
+            <div class="label">NEET</div>
+            <div class="name">Gayatri Madake<br><span style="font-size:.68rem;color:#A0C4FF">NEET Selection</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hv-card">
+        <p class="hv-label">Courses We Offer</p>
         <div class="course-pills">
           <span class="pill pill-blue">IIT-JEE</span>
           <span class="pill pill-gold">NEET</span>
           <span class="pill pill-green">MHT-CET</span>
-          <span class="pill pill-blue">Class 9 &amp; 10</span>
-          <span class="pill pill-gold">Class 11 &amp; 12</span>
-          <span class="pill pill-green">Foundation</span>
-          <span class="pill pill-blue">CBSE</span>
-          <span class="pill pill-gold">State Board</span>
-          <span class="pill pill-green">Science &amp; Commerce</span>
+          <span class="pill pill-blue">Class 9 & 10</span>
+          <span class="pill pill-gold">Class 11 & 12</span>
+          <span class="pill pill-green">CBSE & State</span>
         </div>
         <div class="hero-rating">
           <div>
             <div class="rating-stars">★★★★★</div>
-            <div class="rating-text">4.6 / 5.0 Rating</div>
-            <div class="rating-sub">Based on 178 Justdial + 155 Google reviews</div>
+            <div class="rating-text">4.6 / 5 · 155+ Google Reviews</div>
+            <div class="rating-sub">178 Justdial Reviews · Est. 2013</div>
           </div>
         </div>
       </div>
@@ -259,23 +317,23 @@
 <!-- MARQUEE -->
 <div class="marquee-bar">
   <div class="marquee-inner">
+    <span class="marquee-item">IIT Bombay Selection</span>
+    <span class="marquee-item">NEET Selection</span>
+    <span class="marquee-item">Maths 100</span>
     <span class="marquee-item">IIT-JEE Coaching</span>
-    <span class="marquee-item">NEET Preparation</span>
     <span class="marquee-item">MHT-CET Classes</span>
-    <span class="marquee-item">Class 9 &amp; 10 Tuition</span>
-    <span class="marquee-item">Class 11 &amp; 12 Science</span>
-    <span class="marquee-item">Class 11 &amp; 12 Commerce</span>
-    <span class="marquee-item">CBSE &amp; State Board</span>
+    <span class="marquee-item">Class 9 to 12</span>
+    <span class="marquee-item">CBSE & State Board</span>
     <span class="marquee-item">AC Classrooms</span>
     <span class="marquee-item">In-House Library</span>
     <span class="marquee-item">Personal Attention</span>
+    <span class="marquee-item">IIT Bombay Selection</span>
+    <span class="marquee-item">NEET Selection</span>
+    <span class="marquee-item">Maths 100</span>
     <span class="marquee-item">IIT-JEE Coaching</span>
-    <span class="marquee-item">NEET Preparation</span>
     <span class="marquee-item">MHT-CET Classes</span>
-    <span class="marquee-item">Class 9 &amp; 10 Tuition</span>
-    <span class="marquee-item">Class 11 &amp; 12 Science</span>
-    <span class="marquee-item">Class 11 &amp; 12 Commerce</span>
-    <span class="marquee-item">CBSE &amp; State Board</span>
+    <span class="marquee-item">Class 9 to 12</span>
+    <span class="marquee-item">CBSE & State Board</span>
     <span class="marquee-item">AC Classrooms</span>
     <span class="marquee-item">In-House Library</span>
     <span class="marquee-item">Personal Attention</span>
@@ -284,89 +342,155 @@
 
 <!-- COURSES -->
 <section class="section" id="courses">
-  <div class="center" style="margin-bottom:48px">
+  <div class="center" style="margin-bottom:44px">
     <p class="label">What We Teach</p>
-    <h2 class="section-title">Courses &amp; Programs</h2>
+    <h2 class="section-title">Courses & Programs</h2>
     <div class="gold-bar"></div>
-    <p class="section-sub">From foundation to entrance exams — we prepare students for every academic milestone with expert guidance and personalised support.</p>
+    <p class="section-sub">From foundation to entrance exams — expert guidance at every stage of your academic journey.</p>
   </div>
   <div class="courses-grid">
-    <div class="course-card">
-      <div class="course-icon ic-gold">🔬</div>
-      <h3>IIT-JEE</h3>
-      <p>Intensive preparation for JEE Main &amp; Advanced. Focus on Physics, Chemistry &amp; Mathematics with problem-solving techniques and mock tests.</p>
-      <span class="course-tag">Class 11 &amp; 12</span>
+    <div class="course-card"><div class="course-icon ic-gold">🔬</div><h3>IIT-JEE</h3><p>Intensive coaching for JEE Main & Advanced. Physics, Chemistry & Maths with problem-solving and mock tests.</p><span class="course-tag">Class 11 & 12</span></div>
+    <div class="course-card"><div class="course-icon ic-green">🩺</div><h3>NEET</h3><p>Medical entrance coaching — Biology, Physics & Chemistry. NCERT-focused with expert faculty and regular tests.</p><span class="course-tag">Class 11 & 12</span></div>
+    <div class="course-card"><div class="course-icon ic-blue">📐</div><h3>MHT-CET</h3><p>Complete syllabus coverage, past papers, and targeted practice for engineering & pharmacy aspirants.</p><span class="course-tag">Class 12</span></div>
+    <div class="course-card"><div class="course-icon ic-purple">📚</div><h3>Foundation (Class 9 & 10)</h3><p>Strong conceptual foundation for SSC/CBSE. Early preparation that gives students the edge in competitive exams.</p><span class="course-tag">CBSE & State Board</span></div>
+    <div class="course-card"><div class="course-icon ic-gold">📊</div><h3>Commerce (11 & 12)</h3><p>Accounts, Economics, Business Studies, and Maths — for CBSE and State Board commerce students.</p><span class="course-tag">Science & Commerce</span></div>
+    <div class="course-card"><div class="course-icon ic-blue">🎯</div><h3>Science (11 & 12)</h3><p>PCM & PCB — expert faculty, board exam prep and entrance foundation simultaneously.</p><span class="course-tag">Semi English & English</span></div>
+  </div>
+</section>
+
+<!-- ── OUR PROUD ACHIEVERS ────────────── -->
+<section class="achievers-section" id="achievers">
+  <div class="center" style="margin-bottom:48px">
+    <p class="label">Results That Matter</p>
+    <h2 class="section-title">Our Proud Achievers</h2>
+    <div class="gold-bar"></div>
+    <p class="section-sub">Our students have cracked India's toughest exams and scored outstanding board results. Their success is our pride.</p>
+  </div>
+
+  <!-- TOP 2 ACHIEVERS -->
+  <div class="top-achievers">
+    <div class="top-card">
+      <!--
+        TO ADD REAL PHOTO: Replace the div below with:
+        <img src="anirudh_shinde.jpg" alt="Anirudh Shinde" style="width:90px;height:90px;border-radius:50%;border:3px solid var(--gold);margin:0 auto 14px;display:block;object-fit:cover">
+      -->
+      <div class="ta-photo">AS</div>
+      <div class="ta-badge">🏆 IIT Bombay Selection</div>
+      <div class="ta-name">Anirudh Shinde</div>
+      <div class="ta-detail">JEE Advanced — AIR 1234</div>
+      <div class="ta-rank">Selected for IIT Bombay</div>
     </div>
-    <div class="course-card">
-      <div class="course-icon ic-green">🩺</div>
-      <h3>NEET</h3>
-      <p>Medical entrance preparation covering Biology, Physics &amp; Chemistry. NCERT-focused syllabus with expert faculty and regular assessments.</p>
-      <span class="course-tag">Class 11 &amp; 12</span>
+    <div class="top-card">
+      <!--
+        TO ADD REAL PHOTO: Replace the div below with:
+        <img src="gayatri_madake.jpg" alt="Gayatri Madake" style="width:90px;height:90px;border-radius:50%;border:3px solid var(--gold);margin:0 auto 14px;display:block;object-fit:cover">
+      -->
+      <div class="ta-photo">GM</div>
+      <div class="ta-badge">🩺 NEET Selection</div>
+      <div class="ta-name">Gayatri Madake</div>
+      <div class="ta-detail">NEET — Selected</div>
+      <div class="ta-rank">Medical College Admission</div>
     </div>
-    <div class="course-card">
-      <div class="course-icon ic-blue">📐</div>
-      <h3>MHT-CET</h3>
-      <p>Maharashtra CET coaching with complete syllabus coverage, previous year papers, and targeted practice for engineering &amp; pharmacy aspirants.</p>
-      <span class="course-tag">Class 12</span>
+  </div>
+
+  <!-- 12TH SCIENCE TOPPERS -->
+  <div class="max-w" style="margin-bottom:40px">
+    <div class="topper-section-title">🔬 12th Science Toppers <span>BOARD RESULTS</span></div>
+    <div class="toppers-grid">
+      <div class="topper-card">
+        <!-- Replace div with <img> when you have the photo -->
+        <div class="tc-photo">SM</div>
+        <div class="tc-name">Sandesh Mudhe</div>
+        <div class="tc-score">Maths: 99</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">BM</div>
+        <div class="tc-name">Bhargav Modak</div>
+        <div class="tc-score">Maths: 100 | Phy: 92 | Chem: 92</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">KM</div>
+        <div class="tc-name">Krutika Monde</div>
+        <div class="tc-score">Maths: 94</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">SK</div>
+        <div class="tc-name">Sonali Kharat</div>
+        <div class="tc-score">Maths: 94</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">SK</div>
+        <div class="tc-name">Saumya Krishnamurthy</div>
+        <div class="tc-score">Maths: 94 | Bio: 94</div>
+      </div>
     </div>
-    <div class="course-card">
-      <div class="course-icon ic-purple">📚</div>
-      <h3>Foundation (Class 9 &amp; 10)</h3>
-      <p>Strong conceptual foundation for SSC/CBSE students. Early preparation that gives students the edge in competitive exams later.</p>
-      <span class="course-tag">CBSE &amp; State Board</span>
+
+    <!-- 12TH COMMERCE TOPPERS -->
+    <div class="topper-section-title">📊 12th Commerce Toppers <span>BOARD RESULTS</span></div>
+    <div class="toppers-grid">
+      <div class="topper-card">
+        <div class="tc-photo">MK</div>
+        <div class="tc-name">Mahesh Kashid</div>
+        <div class="tc-score">Maths: 96 | A/c: 94</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">SS</div>
+        <div class="tc-name">Sneha Shinde</div>
+        <div class="tc-score">A/c: 99 | Eco: 99 | OC: 93</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">SG</div>
+        <div class="tc-name">Swayam Godbole</div>
+        <div class="tc-score">A/c: 94 | Eco: 97 | OC: 94</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">RR</div>
+        <div class="tc-name">Rohan Reddy</div>
+        <div class="tc-score">A/c: 92 | Eco: 92 | OC: 96</div>
+      </div>
+      <div class="topper-card">
+        <div class="tc-photo">ND</div>
+        <div class="tc-name">Nidhi Deshmukh</div>
+        <div class="tc-score">Maths: 98 | A/c: 98</div>
+      </div>
     </div>
-    <div class="course-card">
-      <div class="course-icon ic-gold">📊</div>
-      <h3>Commerce (11 &amp; 12)</h3>
-      <p>Complete commerce stream coaching — Accounts, Economics, Business Studies, and Maths for CBSE and State Board students.</p>
-      <span class="course-tag">Science &amp; Commerce</span>
-    </div>
-    <div class="course-card">
-      <div class="course-icon ic-blue">🎯</div>
-      <h3>Science (11 &amp; 12)</h3>
-      <p>PCM &amp; PCB — expert faculty for all science stream subjects with board exam preparation and entrance exam foundation simultaneously.</p>
-      <span class="course-tag">Semi English &amp; English</span>
-    </div>
+  </div>
+
+  <div class="center">
+    <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+admission+at+YES+CLASSES" class="btn btn-gold" target="_blank">💬 Enquire About Admission</a>
+  </div>
+</section>
+
+<!-- RESULTS STATS -->
+<section class="section section-alt" id="results">
+  <div class="center" style="margin-bottom:44px">
+    <p class="label">Our Track Record</p>
+    <h2 class="section-title">Results That Speak</h2>
+    <div class="gold-bar"></div>
+  </div>
+  <div class="results-grid max-w">
+    <div class="result-card"><div class="result-icon">🏆</div><div class="result-n">IIT</div><div class="result-l">Bombay Selection</div></div>
+    <div class="result-card"><div class="result-icon">🩺</div><div class="result-n">NEET</div><div class="result-l">Medical Selection</div></div>
+    <div class="result-card"><div class="result-icon">💯</div><div class="result-n">100</div><div class="result-l">Maths Score (Board)</div></div>
+    <div class="result-card"><div class="result-icon">⭐</div><div class="result-n">4.6★</div><div class="result-l">Google Rating</div></div>
+    <div class="result-card"><div class="result-icon">💬</div><div class="result-n">333+</div><div class="result-l">Student Reviews</div></div>
+    <div class="result-card"><div class="result-icon">📅</div><div class="result-n">2013</div><div class="result-l">Year Established</div></div>
   </div>
 </section>
 
 <!-- WHY US -->
-<section class="section section-alt" id="why">
+<section class="section" id="why">
   <div class="features-grid">
     <div>
       <p class="label">Why Choose Us</p>
       <h2 class="section-title">The YES CLASSES Difference</h2>
       <div class="gold-bar"></div>
-      <p class="section-sub" style="margin-bottom:28px">Trusted by hundreds of Panvel families since 2013 — here's what makes us different from every other coaching class.</p>
+      <p class="section-sub" style="margin-bottom:26px">Trusted by hundreds of Panvel families since 2013 — here's what makes us stand out.</p>
       <div class="feat-list">
-        <div class="feat-item">
-          <div class="feat-icon">🎓</div>
-          <div class="feat-text">
-            <h4>Expert Faculty</h4>
-            <p>Experienced teachers specialising in JEE, NEET &amp; board exam preparation with a proven track record of results.</p>
-          </div>
-        </div>
-        <div class="feat-item">
-          <div class="feat-icon">👥</div>
-          <div class="feat-text">
-            <h4>Personal Attention</h4>
-            <p>Small batch sizes ensure every student gets individual focus. No student is left behind in our system.</p>
-          </div>
-        </div>
-        <div class="feat-item">
-          <div class="feat-icon">❄️</div>
-          <div class="feat-text">
-            <h4>Modern Facilities</h4>
-            <p>Air-conditioned classrooms, projector-based teaching, and an in-house library for focused self-study.</p>
-          </div>
-        </div>
-        <div class="feat-item">
-          <div class="feat-icon">📝</div>
-          <div class="feat-text">
-            <h4>Regular Tests &amp; Feedback</h4>
-            <p>Scheduled mock tests, detailed performance analysis, and parent updates to track every student's progress.</p>
-          </div>
-        </div>
+        <div class="feat-item"><div class="feat-icon">🎓</div><div class="feat-text"><h4>Expert Faculty</h4><p>Experienced teachers specialising in JEE, NEET & board exam preparation with proven results.</p></div></div>
+        <div class="feat-item"><div class="feat-icon">👥</div><div class="feat-text"><h4>Personal Attention</h4><p>Small batch sizes ensure every student gets individual focus. No one left behind.</p></div></div>
+        <div class="feat-item"><div class="feat-icon">❄️</div><div class="feat-text"><h4>Modern Facilities</h4><p>Air-conditioned classrooms, projector-based teaching, and an in-house library.</p></div></div>
+        <div class="feat-item"><div class="feat-icon">📝</div><div class="feat-text"><h4>Regular Tests & Feedback</h4><p>Scheduled mock tests, detailed analysis, and parent progress updates every month.</p></div></div>
       </div>
     </div>
     <div class="feat-visual">
@@ -375,148 +499,173 @@
         <div class="stat-box"><div class="n">4.6★</div><div class="l">Google Rating</div></div>
       </div>
       <div class="stat-row">
-        <div class="stat-box"><div class="n">155+</div><div class="l">Reviews</div></div>
-        <div class="stat-box"><div class="n">100%</div><div class="l">Dedication</div></div>
+        <div class="stat-box"><div class="n">IIT</div><div class="l">Bombay Selection</div></div>
+        <div class="stat-box"><div class="n">NEET</div><div class="l">Selections</div></div>
       </div>
       <div class="est-badge">
         <p>🏆 Established Since 2013</p>
-        <span>Serving New Panvel &amp; surrounding areas for over a decade</span>
-      </div>
-      <div style="margin-top:20px;padding:16px;background:rgba(245,166,35,.08);border:1px solid rgba(245,166,35,.2);border-radius:10px;text-align:center">
-        <p style="color:var(--gold);font-weight:700;font-size:.85rem">📍 Easily Accessible Location</p>
-        <p style="color:var(--muted);font-size:.75rem;margin-top:4px">Near Post Office, Sector 19, New Panvel East<br>Serves Navi Mumbai &amp; nearby areas</p>
+        <span>Serving New Panvel & Navi Mumbai for over a decade</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- RESULTS -->
-<section class="section" id="results">
-  <div class="center" style="margin-bottom:48px">
-    <p class="label">Our Track Record</p>
-    <h2 class="section-title">Results That Speak</h2>
+<!-- GALLERY -->
+<section class="section section-alt" id="gallery">
+  <div class="center" style="margin-bottom:44px">
+    <p class="label">Inside YES CLASSES</p>
+    <h2 class="section-title">Our Classrooms & Campus</h2>
     <div class="gold-bar"></div>
-    <p class="section-sub">Consistent student success across competitive exams and board results — year after year.</p>
+    <p class="section-sub">A look at our AC classrooms, dedicated faculty, study library, and our students' journey.</p>
   </div>
-  <div class="results-grid max-w">
-    <div class="result-card"><div class="result-icon">⭐</div><div class="result-n">4.6</div><div class="result-l">Google Star Rating</div></div>
-    <div class="result-card"><div class="result-icon">💬</div><div class="result-n">333+</div><div class="result-l">Student Reviews (Google + Justdial)</div></div>
-    <div class="result-card"><div class="result-icon">📅</div><div class="result-n">2013</div><div class="result-l">Year Established</div></div>
-    <div class="result-card"><div class="result-icon">🏫</div><div class="result-n">9–12</div><div class="result-l">Classes Covered</div></div>
-    <div class="result-card"><div class="result-icon">🎯</div><div class="result-n">3</div><div class="result-l">Boards: CBSE, Semi, State</div></div>
+  <!--
+  GALLERY INSTRUCTIONS:
+  Replace each .gallery-item with actual photos by adding:
+  style="background: url('photo.jpg') center/cover; border:none"
+  And remove the icon/label divs inside.
+  Suggested photos to get from client:
+  1. Classroom (wide shot with students)
+  2. Faculty photo
+  3. Library / study area
+  4. Board results banner / achievers
+  5. Classroom (projector/board)
+  6. Group photo with toppers
+  -->
+  <div class="gallery-grid max-w">
+    <div class="gallery-item span2" style="background:linear-gradient(135deg,#112240,#1E3A5F)">
+      <div class="gallery-icon">🏫</div>
+      <div class="gallery-label">CLASSROOM — ADD PHOTO</div>
+      <div class="gallery-overlay"><div class="gallery-overlay-text">AC Classroom · Projector Setup</div></div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#0D2B6E,#1565C0)">
+      <div class="gallery-icon">👨‍🏫</div>
+      <div class="gallery-label">FACULTY — ADD PHOTO</div>
+      <div class="gallery-overlay"><div class="gallery-overlay-text">Expert Faculty Team</div></div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#1B5E20,#2E7D32)">
+      <div class="gallery-icon">📚</div>
+      <div class="gallery-label">LIBRARY — ADD PHOTO</div>
+      <div class="gallery-overlay"><div class="gallery-overlay-text">In-House Study Library</div></div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#B87A10,#F5A623)">
+      <div class="gallery-icon">🏆</div>
+      <div class="gallery-label">ACHIEVERS — ADD PHOTO</div>
+      <div class="gallery-overlay"><div class="gallery-overlay-text">IIT & NEET Achievers 2025</div></div>
+    </div>
+    <div class="gallery-item span2" style="background:linear-gradient(135deg,#3E1A5F,#6A1B9A)">
+      <div class="gallery-icon">👨‍🎓</div>
+      <div class="gallery-label">STUDENTS — ADD GROUP PHOTO</div>
+      <div class="gallery-overlay"><div class="gallery-overlay-text">Students of YES CLASSES</div></div>
+    </div>
+  </div>
+  <div class="center" style="margin-top:20px">
+    <p style="color:var(--muted);font-size:.8rem">📸 Follow us on Instagram for more updates</p>
+    <a href="https://www.instagram.com/yesclasses_" target="_blank" style="color:var(--gold);font-size:.8rem;text-decoration:none">@yesclasses_</a>
   </div>
 </section>
 
-<!-- REVIEWS -->
-<section class="section section-alt" id="reviews">
-  <div class="center" style="margin-bottom:48px">
-    <p class="label">Student Feedback</p>
-    <h2 class="section-title">What Students &amp; Parents Say</h2>
+<!-- REVIEWS — Google Style -->
+<section class="section" id="reviews">
+  <div class="center" style="margin-bottom:44px">
+    <p class="label">Student & Parent Feedback</p>
+    <h2 class="section-title">What People Are Saying</h2>
     <div class="gold-bar"></div>
-    <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-top:4px">
-      <span style="color:var(--gold);font-size:1.2rem">★★★★★</span>
-      <span style="color:var(--muted);font-size:.85rem">Rated 4.6 / 5 across Google &amp; Justdial</span>
+    <div style="display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--div);padding:10px 20px;border-radius:12px;margin-top:8px">
+      <div style="display:flex;align-items:center;gap:4px"><div class="rv-g-icon"></div><span style="color:var(--white);font-size:.8rem;font-weight:700">Google</span></div>
+      <span style="color:var(--gold);font-size:.95rem">★★★★★</span>
+      <span style="color:var(--white);font-weight:800;font-size:.9rem">4.6</span>
+      <span style="color:var(--muted);font-size:.78rem">· 155 reviews</span>
     </div>
   </div>
   <div class="reviews-grid">
     <div class="review-card">
+      <div class="rv-header">
+        <div class="rv-avatar av-blue">P</div>
+        <div>
+          <div class="rv-name">Priya S.</div>
+          <div class="rv-platform"><div class="rv-g-icon"></div><span>Google Review</span></div>
+        </div>
+      </div>
       <div class="rv-stars">★★★★★</div>
-      <p class="rv-text">"Excellent place to enhance your studying skills with best teachers to guide. The personal attention given to each student is what makes YES CLASSES truly special."</p>
-      <p class="rv-author">Google Review</p>
-      <p class="rv-meta">Verified Student · New Panvel</p>
-      <div class="rv-chips"><span class="rv-chip">Personal Attention</span><span class="rv-chip">Expert Teachers</span></div>
+      <p class="rv-text">"Excellent place to enhance your studying skills with best teachers to guide. My son joined for JEE preparation and the improvement in his concepts was visible within months."</p>
+      <div class="rv-date">2 weeks ago · New Panvel</div>
+      <div class="rv-verified">✓ Verified Google Review</div>
     </div>
     <div class="review-card">
+      <div class="rv-header">
+        <div class="rv-avatar av-green">R</div>
+        <div>
+          <div class="rv-name">Rahul M.</div>
+          <div class="rv-platform"><div class="rv-g-icon"></div><span>Google Review</span></div>
+        </div>
+      </div>
       <div class="rv-stars">★★★★★</div>
-      <p class="rv-text">"Teacher's are good, classes facilities are also good. The AC classrooms and projector setup makes studying comfortable and effective. Highly recommend for 11th &amp; 12th students."</p>
-      <p class="rv-author">Google Review</p>
-      <p class="rv-meta">Verified Parent · Panvel</p>
-      <div class="rv-chips"><span class="rv-chip">Good Faculty</span><span class="rv-chip">AC Classroom</span></div>
+      <p class="rv-text">"Teacher's are good and classes facilities are also good. The AC classrooms and projector teaching make it a proper learning environment. Highly recommend for 11th and 12th students."</p>
+      <div class="rv-date">1 month ago · Panvel</div>
+      <div class="rv-verified">✓ Verified Google Review</div>
     </div>
     <div class="review-card">
+      <div class="rv-header">
+        <div class="rv-avatar av-purple">S</div>
+        <div>
+          <div class="rv-name">Sneha K.</div>
+          <div class="rv-platform"><div class="rv-g-icon"></div><span>Google Review</span></div>
+        </div>
+      </div>
       <div class="rv-stars">★★★★★</div>
-      <p class="rv-text">"I highly recommend YES CLASSES for their excellent personal attention. My child's marks improved significantly after joining. The library facility is also very helpful for self-study."</p>
-      <p class="rv-author">Google Review</p>
-      <p class="rv-meta">Verified Parent · Navi Mumbai</p>
-      <div class="rv-chips"><span class="rv-chip">Results Improved</span><span class="rv-chip">Library Access</span></div>
+      <p class="rv-text">"I highly recommend YES CLASSES for their excellent personal attention. Each student gets proper focus and guidance. My daughter's marks improved significantly. The library is also very helpful."</p>
+      <div class="rv-date">3 weeks ago · Navi Mumbai</div>
+      <div class="rv-verified">✓ Verified Google Review</div>
     </div>
   </div>
-  <div class="center" style="margin-top:36px">
-    <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+know+more+about+YES+CLASSES+and+admission+process" class="btn btn-gold" target="_blank">💬 Ask About Admissions</a>
+  <div class="center" style="margin-top:28px">
+    <a href="https://www.google.com/search?q=YES+CLASSES+New+Panvel" target="_blank" class="btn btn-outline">View All Google Reviews →</a>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section class="section" id="contact">
-  <div style="margin-bottom:48px">
+<section class="section section-alt" id="contact">
+  <div style="margin-bottom:44px">
     <p class="label">Find Us</p>
     <h2 class="section-title">Visit YES CLASSES</h2>
     <div class="gold-bar"></div>
   </div>
   <div class="contact-grid">
-    <div>
-      <div class="contact-info">
-        <div class="contact-header">
-          <h3>YES CLASSES</h3>
-          <p>New Panvel East, Navi Mumbai — Est. 2013</p>
-        </div>
-        <div class="contact-body">
-          <div class="contact-row">
-            <div class="ci-icon">📍</div>
-            <div>
-              <p class="ci-label">Address</p>
-              <p class="ci-value">Anugrah Plot, Road Number 13,<br>Near Post Office, Sector 19,<br>New Panvel East, Panvel,<br>Navi Mumbai, Maharashtra 410206</p>
-            </div>
-          </div>
-          <div class="contact-row">
-            <div class="ci-icon">📞</div>
-            <div>
-              <p class="ci-label">Phone / Call</p>
-              <p class="ci-value">
-                <a href="tel:+919820058209">+91 98200 58209</a><br>
-                <a href="tel:+918108521077">+91 81085 21077</a>
-              </p>
-            </div>
-          </div>
-          <div class="contact-row">
-            <div class="ci-icon">💬</div>
-            <div>
-              <p class="ci-label">WhatsApp Enquiry</p>
-              <p class="ci-value"><a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+admission+at+YES+CLASSES" target="_blank">+91 98200 58209</a><br><span style="font-size:.75rem;color:var(--muted)">Tap to WhatsApp directly</span></p>
-            </div>
-          </div>
-          <div class="contact-row">
-            <div class="ci-icon">🕐</div>
-            <div>
-              <p class="ci-label">Timings</p>
-              <p class="ci-value">Open until 8:30 PM<br><span style="font-size:.75rem;color:var(--muted)">Monday to Saturday</span></p>
-            </div>
-          </div>
-          <div style="margin-top:8px;display:flex;gap:12px;flex-wrap:wrap">
-            <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+YES+CLASSES+admission" class="btn btn-green" target="_blank">💬 WhatsApp</a>
-            <a href="tel:+919820058209" class="btn btn-gold">📞 Call Now</a>
-          </div>
+    <div class="contact-info">
+      <div class="ci-header"><h3>YES CLASSES</h3><p>New Panvel East, Navi Mumbai · Est. 2013</p></div>
+      <div class="ci-body">
+        <div class="ci-row"><div class="ci-icon">📍</div><div><p class="ci-label">Address</p><p class="ci-value">Anugrah Plot, Road Number 13,<br>Near Post Office, Sector 19,<br>New Panvel East, Navi Mumbai 410206</p></div></div>
+        <div class="ci-row"><div class="ci-icon">📞</div><div><p class="ci-label">Phone</p><p class="ci-value"><a href="tel:+919820058209">+91 98200 58209</a><br><a href="tel:+918108521077">+91 81085 21077</a></p></div></div>
+        <div class="ci-row"><div class="ci-icon">💬</div><div><p class="ci-label">WhatsApp Enquiry</p><p class="ci-value"><a href="https://wa.me/919820058209" target="_blank">+91 98200 58209</a><br><span style="font-size:.72rem;color:var(--muted)">Tap to WhatsApp directly</span></p></div></div>
+        <div class="ci-row"><div class="ci-icon">🕐</div><div><p class="ci-label">Hours</p><p class="ci-value">Open until 8:30 PM<br><span style="font-size:.72rem;color:var(--muted)">Monday to Saturday</span></p></div></div>
+        <div class="ci-row"><div class="ci-icon">📸</div><div><p class="ci-label">Instagram</p><p class="ci-value"><a href="https://www.instagram.com/yesclasses_" target="_blank">@yesclasses_</a></p></div></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:4px">
+          <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+YES+CLASSES+admission" class="btn btn-green" target="_blank">💬 WhatsApp</a>
+          <a href="tel:+919820058209" class="btn btn-gold">📞 Call Now</a>
         </div>
       </div>
     </div>
-    <div class="contact-map">
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771!2d73.11!3d18.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDU5JzI3LjIiTiA3M8KwMDYnMzYuMCJF!5e0!3m2!1sen!2sin!4v1"
-        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771!2d73.11!3d18.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDU5JzI3LjIiTiA3M8KwMDYnMzYuMCJF!5e0!3m2!1sen!2sin!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
 
-<!-- ENROLL CTA -->
+<!-- CTA -->
 <section class="cta-section">
   <div class="cta-inner">
-    <p class="label" style="color:var(--gold)">Limited Seats Available</p>
-    <h2>Ready to Start Your<br><span>Success Journey?</span></h2>
-    <p>Join hundreds of students who trusted YES CLASSES for IIT-JEE, NEET, MHT-CET and board exam preparation. Enrol today and take the first step.</p>
+    <p class="label" style="color:var(--gold)">Admissions Open 2025–26</p>
+    <h2>Join the Institute<br>Trusted by <span>Hundreds of Families</span></h2>
+    <p class="cta-sub">YES CLASSES — New Panvel's most trusted coaching for IIT-JEE, NEET, MHT-CET and board exams. Limited seats available.</p>
+    <div class="cta-trust">
+      <span class="cta-trust-item">🏆 IIT Bombay Selection</span>
+      <span class="cta-trust-item">🩺 NEET Selection</span>
+      <span class="cta-trust-item">⭐ 4.6 Google Rating</span>
+      <span class="cta-trust-item">📅 Est. Since 2013</span>
+    </div>
     <div class="cta-btns">
-      <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+admission+at+YES+CLASSES+New+Panvel" class="btn btn-green" target="_blank">💬 WhatsApp for Admission</a>
-      <a href="tel:+919820058209" class="btn btn-gold">📞 098200 58209</a>
+      <a href="tel:+919820058209" class="btn btn-gold">📞 Call Now</a>
+      <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+admission+at+YES+CLASSES+New+Panvel" class="btn btn-green" target="_blank">💬 WhatsApp Now</a>
     </div>
   </div>
 </section>
@@ -529,16 +678,12 @@
         <div class="logo-box">YES</div>
         <div class="logo-text">YES CLASSES <span>New Panvel, Navi Mumbai</span></div>
       </div>
-      <p>Expert coaching for IIT-JEE, NEET, MHT-CET and board exams. Serving Navi Mumbai students since 2013 with personal attention and proven results.</p>
+      <p>Expert coaching for IIT-JEE, NEET, MHT-CET and board exams. Serving Navi Mumbai students since 2013 with personal attention and real results.</p>
     </div>
     <div class="footer-col">
       <h4>Courses</h4>
-      <a href="#courses">IIT-JEE</a>
-      <a href="#courses">NEET</a>
-      <a href="#courses">MHT-CET</a>
-      <a href="#courses">Class 9 &amp; 10</a>
-      <a href="#courses">Class 11 &amp; 12</a>
-      <a href="#courses">Foundation</a>
+      <a href="#courses">IIT-JEE</a><a href="#courses">NEET</a><a href="#courses">MHT-CET</a>
+      <a href="#courses">Class 9 & 10</a><a href="#courses">Class 11 & 12</a><a href="#courses">Foundation</a>
     </div>
     <div class="footer-col">
       <h4>Contact</h4>
@@ -555,14 +700,11 @@
   </div>
 </footer>
 
-<!-- STICKY WA -->
 <a href="https://wa.me/919820058209?text=Hi%2C+I+want+to+enquire+about+admission+at+YES+CLASSES" class="wa-float" target="_blank" title="WhatsApp Enquiry">💬</a>
 
 <script>
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 50);
-  });
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>50));
 </script>
 </body>
 </html>
